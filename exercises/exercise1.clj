@@ -80,6 +80,7 @@ TE
 ;; 
 (concat '(1 2 3) '(4 5 6))
 (concat '(A) '(1 2 3))
+(concat [1 2 3] [4 5 6])
 (reverse '(1 2 3))
 (last '(1 2 3))
 
